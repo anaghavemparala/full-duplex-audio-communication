@@ -65,5 +65,4 @@ Both terminals perform transmission and reception simultaneously with minimum or
 - Concurrent transmission and reception.
 
 ## Author
-Vemparala Naga Surya Anagha 
-Electronics and Communication Engineering Student 
+Vemparala Naga Surya Anagha(ECE)
